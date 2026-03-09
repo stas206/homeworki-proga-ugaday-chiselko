@@ -1,0 +1,7 @@
+PlayerName: Стас
+MaxLevel: 3
+Score: 90
+---
+PlayerName: Иугуль
+MaxLevel: 1
+Score: 0
